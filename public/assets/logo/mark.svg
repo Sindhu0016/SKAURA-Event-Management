@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="SKAURA Event Management">
+  <defs>
+    <linearGradient id="goldFill" x1="18%" y1="8%" x2="82%" y2="92%">
+      <stop offset="0%" stop-color="#f7e7a1"/>
+      <stop offset="35%" stop-color="#e8c547"/>
+      <stop offset="70%" stop-color="#d4a84b"/>
+      <stop offset="100%" stop-color="#b8922a"/>
+    </linearGradient>
+    <linearGradient id="goldStroke" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f3d978"/>
+      <stop offset="100%" stop-color="#c9a227"/>
+    </linearGradient>
+    <radialGradient id="spark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff8d6"/>
+      <stop offset="55%" stop-color="#f0c24b"/>
+      <stop offset="100%" stop-color="#f0c24b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <circle cx="32" cy="32" r="30" fill="#0b1228"/>
+  <circle cx="32" cy="32" r="28" fill="none" stroke="url(#goldStroke)" stroke-width="2.8"/>
+  <circle cx="32" cy="32" r="23.5" fill="none" stroke="url(#goldStroke)" stroke-width="1.1" opacity="0.85"/>
+  <circle cx="32" cy="32" r="20.5" fill="none" stroke="url(#goldStroke)" stroke-width="0.9" opacity="0.7"/>
+
+  <path
+    d="M32 15.2
+       L45.2 47.8
+       H39.6
+       L36.55 39.2
+       H27.45
+       L24.4 47.8
+       H18.8
+       Z
+       M28.55 34.6
+       H35.45
+       L32 25.1
+       Z"
+    fill="url(#goldFill)"
+  />
+  <path
+    d="M21.2 31.8
+       C25.8 27.2, 38.2 27.2, 42.8 31.8"
+    fill="none"
+    stroke="url(#goldFill)"
+    stroke-width="2.4"
+    stroke-linecap="round"
+  />
+  <circle cx="32" cy="14.2" r="2.2" fill="url(#spark)"/>
+  <circle cx="32" cy="14.2" r="1.15" fill="#fff4c2"/>
+</svg>
